@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: rgb(23, 23, 23);
+    font-family: 'Open Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+header{
+    position: relative;
+    width: 80%;
+    height: 90%;
+    /*border: 1px solid #fff;*/
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 0px 25px -1px #000;
+}
+header::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url(avatar-fire-and-ash.avif) no-repeat center center/cover;
+    opacity: .9;
+    z-index: -1;
+}
+header::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, transparent, #000);
+    z-index: -1;
+}
+header video{
+    position: absolute;
+    width: 120%;
+    height: 190%;
+    object-fit: cover;
+    top: -47%;
+    z-index: -1;
+}
+
+header nav{
+    width: 100%;
+    height: 10%;
+    /*border: 1px solid #fff;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+header nav .logo_ul{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+header nav .logo_ul img {
+  width: 140px;
+  height: auto;
+}
+
+header nav .logo_ul ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+}
+
+header nav .logo_ul ul li {
+  padding: 3px 15px;
+}
+
+header nav .logo_ul ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    transition: .3s linear;
+}
+header nav .logo_ul ul li a:hover{
+    color: rgb(255, 255, 255, .7)
+
+}
+header nav .search_user{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header nav .search_user input{
+    padding: 3px 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background: rgb(255, 255, 255, .3);
+    color: #fff;
+    margin-right: 10px;
+}
+header nav .search_user input::placeholder{
+    color: #fff;
+}
+
+header nav .search_user img{
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+}
+header nav .search_user .search{
+    position: absolute;
+    width: 320px;
+    height: 290px;
+    /*border: 1px solid #fff;*/
+    right: 0;
+    top: 40px;
+    z-index: 9999;
+    overflow-y: auto;
+}
+header nav .search_user .search::-webkit-scrollbar{
+    width: 5px;
+    background: rgb(255, 255, 255, .3);
+    border-radius: 5px;
+    visibility: hidden;
+}
+header nav .search_user .search::-webkit-scrollbar-thumb{
+    background: rgb(255, 255, 255, .5);
+    border-radius: 5px;
+    visibility: hidden;
+}
+
+header nav .search_user .search:hover:-webkit-scrollbar{
+    visibility: visible;
+}
+header nav .search_user .search:hover:-webkit-scrollbar-thumb{
+    visibility: visible;
+}
+
+header nav .search_user .search .card{
+    position: relative;
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+    padding: 3px 0px;
+    text-decoration: none;
+    display: none;
+}
+header nav .search_user .search .card::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgb(255, 255, 255, .3);
+    backdrop-filter: blur(5px);
+    border-radius: 5px;
+    z-index: -1;
+}
+header nav .search_user .search .card img{
+    width: 28px;
+    height: 90%;
+    border-radius: 2px;
+    margin-left: 8px;
+}
+header nav .search_user .search .card .cont{
+    margin-left: 10px;
+    color: #fff;
+}
+header nav .search_user .search .card .cont h3{
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 25px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    width: 250px;
+}
+header nav .search_user .search .card .cont p{
+    font-size: 10px;
+    color: rgb(255, 255, 255, .7);
+    
+}
+header nav .search_user .search .card .cont p span{
+    color: #101010;
+    background-color: yellow;
+    padding: 0px 3px;
+    font-size: 8px;
+    font-weight: bold;
+    margin: 0px 5px;
+}
+header .content{
+    position: relative;
+    color: #fff;
+    margin-top: 50px;
+    padding-left: 50px;
+}
+header .content h1{
+    font-size: 50px;
+}
+header .content p{
+    font-size: 11px;
+    width: 350px;
+    word-break: break-all;
+}
+header .content h3{
+    font-size: 15px;
+    color: #fff;
+}
+header .content .details{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+header .content .details h5{
+    color: rgb(255, 255, 255, .7);
+    font-size: 13px;
+    margin-right: 10px;
+}
+header .content .details h5 span{
+    color: yellowgreen;
+
+}
+header .content .details h3{
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+}
+header .content .details h3 span{
+    background-color: rgb(250, 250, 8);
+    color: black;
+    padding: 0px 3px;
+    margin: 0px 5px 0px 5px;
+    font-weight: 500;
+    
+}
+header .content .details h3 i{
+    margin-right: 5px;
+}
+
+header section{
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 0px 50px;
+    bottom: 0px;
+    top: 100px;
+    color: #fff;
+
+
+}
+header section .cards{
+    position: relative;
+    width: 50%;
+    height: 200px;
+    /*border: 1px solid #fff;*/
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+}
+header section .cards::-webkit-scrollbar{
+    display: none;
+}
+header section .cards .card{
+    position: relative;
+    min-width: 130px;
+    height: 180px;
+    /*border: 1px solid #fff;*/
+    border-radius: 8px;
+    margin-right: 10px;
+    background: #000;
+    transition: .3s linear;
+    
+}
+header section .cards .card .poster{
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    position: relative;
+}
+header section .cards .card:hover{
+    width: 300px;
+    overflow: hidden;
+}
+header section .cards .card .rest_card{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    left: 0;
+    top: 0;
+    z-index: 999999;
+    opacity: 0;
+    transition: 1s linear;
+}
+
+header section .cards .card .rest_card img{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    z-index: -1;
+
+}
+header section .cards .card .rest_card::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, transparent, #5b5a5abe);
+    left: 0;
+    bottom: 0;
+    z-index: -1;
+}
+header section .cards .card .rest_card .cont{
+    position: absolute;
+    width: 100%;
+    bottom: 10px;
+    left: 0;
+    color: #fff;
+    padding: 0px 20px;
+}
+header section .cards .card .rest_card .cont .sub{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header section .cards .card .rest_card .cont .sub p{
+    font-size: 12px;
+    font-weight: 400;
+    color: rgb(255, 255, 255, .7);
+}
+header section .cards .card .rest_card .cont .sub h3{
+    color: #fff;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+
+}
+header section .cards .card .rest_card .cont .sub h3 span{
+    background-color: rgb(250, 250, 8);
+    color: black;
+    padding: 0px 3px;
+    margin: 0px 5px 0px 5px;
+    font-weight: 500;
+    border-radius: 2px;
+    
+}
+header section .cards .card .rest_card .cont .sub h3 i{
+    margin-right: 3px;
+}
+header section .cards .card:hover .rest_card{
+    opacity: 1;
+
+}
+header section .bi-chevron-left,
+header section .bi-chevron-right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 25px;
+    height: 25px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    z-index: 10;
+}
+
+header section .bi-chevron-left {
+    left: 3%;
+}
+
+header section .bi-chevron-right {
+    right: 3%;
+}
+
+header section .bi-chevron-left:hover,
+header section .bi-chevron-right:hover {
+    background: rgba(255, 255, 255, 0.7);
+    color: #000;
+}
+
+
+
